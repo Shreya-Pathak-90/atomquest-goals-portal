@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "alice.employee@example.com",
+      "name": "Alice Employee",
+      "role": "employee",
+      "manager_id": 2
+    },
+    {
+      "id": 2,
+      "email": "bob.manager@example.com",
+      "name": "Bob Manager",
+      "role": "manager",
+      "manager_id": 3
+    },
+    {
+      "id": 3,
+      "email": "carol.hr@example.com",
+      "name": "Carol Admin",
+      "role": "admin",
+      "manager_id": null
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "owner_id": 1,
+      "title": "Test Goal",
+      "description": "Demo",
+      "uom": "Numeric",
+      "target_value": "100",
+      "weight": 100,
+      "status": "approved",
+      "is_shared": 0,
+      "shared_master_id": null,
+      "locked": 1
+    },
+    {
+      "id": 2,
+      "owner_id": 1,
+      "title": "Smoke Test Goal",
+      "description": "Validate the demo workflow end to end.",
+      "uom": "Numeric",
+      "target_value": "Complete approval flow",
+      "weight": 100,
+      "status": "submitted",
+      "is_shared": 0,
+      "shared_master_id": null,
+      "locked": 0
+    }
+  ],
+  "achievements": [],
+  "audit_logs": [
+    {
+      "id": 1,
+      "goal_id": 1,
+      "changed_by": 2,
+      "change": "Approved by manager",
+      "ts": "2026-05-17T04:47:24.570Z"
+    }
+  ],
+  "lastIds": {
+    "users": 3,
+    "goals": 2,
+    "achievements": 0,
+    "audit_logs": 1
+  },
+  "cycles": {
+    "phase1": {
+      "start": "2026-05-01",
+      "end": "2026-05-31"
+    },
+    "Q1": {
+      "start": "2026-07-01",
+      "end": "2026-07-31"
+    },
+    "Q2": {
+      "start": "2026-10-01",
+      "end": "2026-10-31"
+    },
+    "Q3": {
+      "start": "2027-01-01",
+      "end": "2027-01-31"
+    },
+    "Q4": {
+      "start": "2027-03-01",
+      "end": "2027-04-30"
+    }
+  }
+}
